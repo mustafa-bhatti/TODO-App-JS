@@ -11,12 +11,10 @@ A simple yet effective ToDo list application built with JavaScript, Webpack, and
   * **Upcoming Tasks**: See all tasks scheduled for future dates.
   * **Mark as Complete**: Mark tasks as done to keep track of your progress.
   * **Persistence**: All your projects and tasks are saved in local storage, so your data persists even if you close the browser.
-  * **Responsive Design**: A clean and intuitive user interface.
 
 ## Technologies Used
 
   * **JavaScript**: The core logic of the application.
-  * **Webpack**: For bundling the project's assets (JavaScript, CSS, images).
   * **`date-fns`**: A modern JavaScript date utility library for handling dates (formatting, comparisons).
   * **HTML**: Structure of the web application.
   * **CSS**: Styling of the application, including a clean and responsive layout.
@@ -33,11 +31,11 @@ Make sure you have [Node.js](https://nodejs.org/) and npm installed on your mach
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/GhulamMustafaBhatti/todo-list.git
+    git clone https://github.com/mustafa-bhatti/TODO-App-JS.git
     ```
 2.  Navigate to the project directory:
     ```bash
-    cd todo-list
+    cd TODO-App-Js
     ```
 3.  Install the dependencies:
     ```bash
@@ -49,48 +47,11 @@ Make sure you have [Node.js](https://nodejs.org/) and npm installed on your mach
 To run the application in development mode with live reloading:
 
 ```bash
-npm start
+npm run dev
 ```
 
-This will open the application in your default browser at `http://localhost:8080`.
 
-### Building for Production
 
-To create a production-ready build of the application:
-
-```bash
-npm run build
-```
-
-This will generate optimized and minified files in the `dist/` directory.
-
-### Deployment
-
-The project includes a `deploy` script for easy deployment to GitHub Pages.
-
-```bash
-npm run deploy
-```
-
-This script will:
-
-1.  Build the project (`npm run build`).
-2.  Switch to the `gh-pages` branch and merge `main` into it (`git-branch`).
-3.  Force add the `dist` folder, commit the changes, and push to the `gh-pages` branch using `git subtree push` (`git-deploy`).
-4.  Switch back to the `main` branch.
-
-## Project Structure
-
-  * `src/index.js`: The main entry point of the application.
-  * `src/createProject.js`: Defines the `Project` class for managing task collections.
-  * `src/task.js`: Defines the `Task` class for individual tasks.
-  * `src/ui.js`: Handles user interface interactions and event listeners.
-  * `src/render.js`: Manages rendering projects and tasks to the DOM.
-  * `src/styles.css`: Contains all the CSS for styling the application.
-  * `src/template.html`: The HTML template for the application.
-  * `webpack.common.js`: Common Webpack configuration.
-  * `webpack.dev.js`: Development-specific Webpack configuration.
-  * `package.json`: Project metadata and scripts.
 
 ## Usage
 
